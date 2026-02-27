@@ -11,6 +11,7 @@
 <img src="https://komarev.com/ghpvc/?username=GlobalTechInfo&label=Profile+Views&color=success&style=flat-square" />
 <img src="https://img.shields.io/github/stars/GlobalTechInfo/MEGA-MD?color=blue&style=yellow-square" />
 <img src="https://img.shields.io/github/forks/GlobalTechInfo/MEGA-MD?color=ff00ff&style=flat-square" />
+<img src="https://img.shields.io/github/repo-size/GlobalTechInfo/MEGA-MD?color=success&style=flat-square" />
 <img src="https://img.shields.io/github/last-commit/GlobalTechInfo/MEGA-MD?color=yellow&style=flat-square" />
 <a href="https://discord.gg/fZ7MVJM9sq">
   <img title="Join our Discord" src="https://img.shields.io/discord/1391898062494105752?label=Discord&logo=discord&logoColor=white&style=flat-square&color=7289DA" alt="Discord">
@@ -28,11 +29,11 @@
 
 ### Step 1: Fork the Repository
 
-Click the button below to fork the Mega Bot repository to your GitHub account:
+Click the button below to fork the Mega Md repository to your GitHub account:
 
 <div align="center">
   <a href="https://github.com/GlobalTechInfo/MEGA-MD/fork">
-    <img src="https://img.shields.io/badge/Fork-Repository-blue?style=for-the-badge" alt="Fork the repository"/>
+    <img src="https://img.shields.io/badge/Fork-Repo-orange?style=for-the-badge" alt="Fork the repository"/>
   </a>
 </div>
 
@@ -40,11 +41,11 @@ Click the button below to fork the Mega Bot repository to your GitHub account:
 
 ### Step 2: Get Pair Code
 
-Deploy the bot and easily connect it to your WhatsApp account by pair code. Click the button below to deploy the bot on Replit.
+Easily connect to your WhatsApp account by pair code.
 
 <div align="center">
   <a href="https://mega-pairing.onrender.com" target="_blank">
-    <img src="https://img.shields.io/badge/GET%20PAIR%20CODE-Easy%20Method-ff4d4d?style=for-the-badge" alt="Generate Pair Code"/>
+    <img src="https://img.shields.io/badge/SESSION-ID-ff4d4d?style=for-the-badge" alt="Generate Pair Code"/>
   </a>
 </div>
 
@@ -61,6 +62,15 @@ Deploy the bot and easily connect it to your WhatsApp account by pair code. Clic
 | REMOVEBG_KEY | API key for www.remove.bg |
 | SESSION_ID | Session id you got via pairing |
 
+
+**Use One Of Following ( Optional But Highly Recommended )** 
+
+| Variable | Description 
+|---|---| 
+| MONGO_URL | mongo db connection uri |
+| POSTGRES_URL | postgres:// postgres connection url |
+| MYSQL_URL | mysql://mysql connection url |
+
 ----
 
 ### Step 4: Deploy Now
@@ -70,7 +80,7 @@ Deploy the bot and easily connect it to your WhatsApp account by pair code. Clic
 2. Click the button below to deploy directly In Heroku:
    <br>
    <a href='https://heroku.com/deploy?template=https://github.com/GlobTechInfo/MEGA-MD/Bypass' target="_blank">
-      <img alt='Deploy In Heroku' src='https://img.shields.io/badge/-DEPLOY-purple?style=for-the-badge&logo=heroku&logoColor=white'/>
+      <img alt='Deploy In Heroku' src='https://img.shields.io/badge/-DEPLOY%20NOW-purple?style=for-the-badge&logo=heroku&logoColor=white'/>
    </a>
 
 **Option B: Deploy In Koyeb**
@@ -104,16 +114,32 @@ Deploy the bot and easily connect it to your WhatsApp account by pair code. Clic
    <a href='https://repl.it/github/GlobalTechInfo/MEGA-MD' target="_blank">
       <img alt='Deploy In Replit' src='https://img.shields.io/badge/-DEPLOY-orange?style=for-the-badge&logo=replit&logoColor=white'/>
    </a>
-   
-**Option F: Deploy In Panel**
- 1. First You Have to Sign up on discord using web or app then click below.
-2. [Sign Up On Panel](https://bot-hosting.net/?aff=1097457675723341836) if you don’t have Already.
-3. Click the button below to deploy using Panel:
+
+**Option F: Deploy In Sevalla**
+1. [Sign Up on Sevalla](https://sevalla.com/signup/) if you haven’t already.
+2. Click the button below to deploy using Sevalla:
    <br>
-   <a href='https://bot-hosting.net/?aff=1097457675723341836' target="_blank">
-      <img alt='Deploy In Panel' src='https://img.shields.io/badge/-DEPLOY-green?style=for-the-badge&logo=Cloudflare&logoColor=white'/>
+   <a href='https://sevalla.com' target="_blank">
+      <img alt='Deploy In Sevalla' src='https://img.shields.io/badge/-DEPLOY%20NOW-blue?style=for-the-badge&logo=sevalla&logoColor=white'/>
    </a>
    
+**Option G: Deploy In Fly.io**
+1. [Sign Up on Fly.io](https://fly.io/app/sign-up) if you haven’t already.
+2. Click the button below to deploy using Fly.io:
+   <br>
+   <a href='https://fly.io' target="_blank">
+      <img alt='Deploy In Sevalla' src='https://img.shields.io/badge/-DEPLOY%20NOW-magenta?style=for-the-badge&logo=flyio&logoColor=white'/>
+   </a>
+
+**Option H: Deploy In Panel**
+1. First You Have to Sign up on discord using web or app then click below.
+2. [Sign Up On Panel](https://optiklink.com/auth) if you don’t have Already.
+3. Click the button below to deploy using Panel:
+   <br>
+   <a href='https://control.optiklink.com/' target="_blank">
+      <img alt='Deploy In Panel' src='https://img.shields.io/badge/-DEPLOY-green?style=for-the-badge&logo=Cloudflare&logoColor=white'/>
+   </a>
+
 ---
 
 ### Join Us
@@ -132,13 +158,18 @@ Deploy the bot and easily connect it to your WhatsApp account by pair code. Clic
 ## Features
 
 - **Tag all group members** with the `.tagall` command
+- **Automated Tasks** with the `.autoreact, .autostatus, .autoread` commands
 - **Admin restricted usage** (Only group admins can use certain commands)
+- **Owner restricted usage** (Only owner/sudo can use certain commands)
 - **Games** like Tic-Tac-Toe for interactive group engagement
+- **Social Media** downloaders for popular social media webistes and apps
+- **Text Makers** with `.ephoto`
 - **Text-to-Speech** with `.tts`
 - **Sticker creation** with `.sticker`
+- **Logo creations** with `.ephoto`
 - **Anti-link detection** for group safety
 - **Warn and manage group members** with admin control
-- **And many more.....**
+- **And much more .....**
 
 ---
 
@@ -152,13 +183,10 @@ It is lightweight and can be easily customized to add more commands as per your 
 
 ## Self Hosting Guide
 
-### Deploye in Termux/Ubuntu/Vps/Rdp
+### Deploy in Termux/Ubuntu
    
 ```
-pkg update && pkg upgrade -y
-```
-```
-pkg install proot-distro
+pkg update && pkg upgrade -y && pkg install proot-distro -y
 ```
 ```
 proot-distro install ubuntu
@@ -167,34 +195,16 @@ proot-distro install ubuntu
 proot-distro login ubuntu
 ```
 ```
-apt update && apt upgrade -y
-```
-```
-apt install -y webp git ffmpeg curl imagemagick
-```
-```
-apt -y remove nodejs
-curl -fsSl https://deb.nodesource.com/setup_20.x | bash - && apt -y install nodejs
-```
-```
-exit
-```
-```
-proot-distro login ubuntu
+apt update && apt upgrade -y && apt install -y git ffmpeg build-essential libvips-dev webp nodejs npm
 ```
 ```
 git clone https://github.com/<your gitHub Username>/MEGA-MD
 cd MEGA-MD
 ```
 ```
-npm install
+npm install && npm start
 ```
-```
-npm start
-```
-
 ---
-
 
 ## License
 
@@ -221,10 +231,6 @@ If you like this project, please give it a [⭐️ star on GitHub](https://githu
 
 ---
 
-## Important Warning
-
-**Note:** This bot is created for educational purposes only. This is NOT an official WhatsApp bot. Using this bot may lead to your WhatsApp account being banned. Use it at your own risk. The developers will not be responsible for any consequences or account bans that may occur while using this bot.
-
 ## Legal Notice
 
 - This project is not affiliated with, authorized, maintained, sponsored or endorsed by WhatsApp or any of its affiliates or subsidiaries.
@@ -232,13 +238,6 @@ If you like this project, please give it a [⭐️ star on GitHub](https://githu
 - Do not spam people with this bot.
 - Do not use this bot to send bulk messages or for illegal purposes.
 - The developers assume no liability and are not responsible for any misuse or damage caused by this program.
-
-### MIT License
-This project is licensed under the MIT License. However, you must:
-- Use this software in compliance with all applicable laws and regulations
-- Include original license and copyright notices
-- Credit original authors
-- Not use for spam or malicious purposes
 
 ## Copyright Notice
 
@@ -254,3 +253,4 @@ This project contains code from various open source projects:
 - If A plugin's code is obfuscated , You don't have permission to edit it in any form 
 - Don't Forget to Give Credits If you are using or Reuploading My Plugins/files
 - Have A Good Day
+
